@@ -1,0 +1,6 @@
+candidate_id,game_date,opponent,event_status,official_result_counted,box_available,is_simulation,import_action
+1,2026-12-01,Fitzroy,COMPLETED,1,1,0,READY_STATS_ONLY
+2,2026-11-24,Malvern,COMPLETED,1,1,0,SKIP_DUPLICATE
+3,2026-11-28,Werribee,RAINOUT,0,0,0,SKIP_NO_GAME
+4,2026-12-05,Cheltenham,SCHEDULED,0,0,0,WAIT_RESULT
+5,2026-12-05,Cheltenham,COMPLETED,1,0,1,WAIT_BOX

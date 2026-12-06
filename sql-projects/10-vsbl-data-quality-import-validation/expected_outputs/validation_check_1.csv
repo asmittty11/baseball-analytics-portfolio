@@ -1,0 +1,8 @@
+dataset,observed_rows,expected_rows,status
+Day 1 ladder,16,16,PASS
+Day 1 coverage,9,9,PASS
+Day 2 QC checks,12,12,PASS
+Day 3 imported,4,4,PASS
+Day 3 queue,5,5,PASS
+Day 4 coverage,8,8,PASS
+Day 4 QC issues,9,9,PASS

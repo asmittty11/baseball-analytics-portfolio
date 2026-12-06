@@ -20,7 +20,7 @@ A live, browser-based analytics and scouting dashboard supporting Melbourne Base
 | **[Interactive Dashboard ↗](https://asmittty11.github.io/melbourne-baseball-dashboard/)** | Filterable batting and pitching data, team and player trends, league standings and comparisons |
 | **[Scouting & Performance Reports](https://asmittty11.github.io/melbourne-baseball-dashboard/)** | Matchup-specific advance scouting PDFs, weekly tendencies, coaching notes and archived analyses |
 | **[Source Code & Methodology](https://github.com/asmittty11/melbourne-baseball-dashboard)** | Structured JSON data, reporting scripts, quality checks, manual update workflow and publication history |
-| **[Most Recent Weekly Tendencies](https://github.com/asmittty11/melbourne-baseball-dashboard/blob/main/text_reports/Melbourne_Weekly_Season_Tendencies_2026-11-24.md)** | November 24 snapshot of Melbourne's performance, source limits and actionable observations |
+| **[Archived Weekly Tendencies (Nov 25)](https://github.com/asmittty11/melbourne-baseball-dashboard/blob/main/text_reports/Melbourne_Weekly_Season_Tendencies_2026-11-25.md)** | Dated 12-game tendencies snapshot, source limits and coaching observations; refer to the dashboard for current games |
 
 **How it works:** GameDay player lines and official standings are checked and compiled into cumulative datasets. The website presents sortable records and linked reports, while GitHub Actions publish updated PDFs. Individual player-stat coverage can differ from official completed games; estimates, missing data and source discrepancies are explicitly identified. The project is updated manually, not through a live league API.
 
@@ -30,6 +30,8 @@ A live, browser-based analytics and scouting dashboard supporting Melbourne Base
 
 | Project | Focus | Skills demonstrated |
 | :--- | :--- | :--- |
+| **[Melbourne Baseball Performance Analysis](sql-projects/09-melbourne-baseball-performance-analysis/README.md)** | Dated VSBL batting/pitching case study with independently reconciled club totals | SQLite, baseball IP-to-outs, ERA/WHIP, qualification, QC |
+| **[VSBL Data Quality & Import Validation](sql-projects/10-vsbl-data-quality-import-validation/README.md)** | Source coverage, exceptions, historical import replay and readiness triage | CTEs, LEFT JOIN, CASE, conditional aggregation, NULL handling |
 | **[Baseball Data Quality & SLA Monitoring](sql-projects/07-baseball-data-quality-sla/README.md)** | QC completion, backlog, SLA tracking and operator accountability | SQLite, aggregations, conditional metrics, reporting |
 | **[Baseball Operations QC Dashboard](sql-projects/06-baseball-operations-qc-dashboard/README.md)** | Findings by league, operator and team, including unresolved priorities | Joins, grouping, CASE expressions, data validation |
 | **[Goldcomb Goods — E-commerce Analysis](sql-projects/08-goldcomb-goods-case-study/README.md)** | Customers, refunds, revenue reconciliation and monthly trends | Business analysis, SQL, reconciliation |
@@ -40,7 +42,7 @@ A live, browser-based analytics and scouting dashboard supporting Melbourne Base
 
 ### Reproducing the SQL work
 
-For projects 01–04, run [the demonstration schema](documentation/demo_schema.sql) in SQLite before executing the query files. Larger case studies contain their own setup or documentation. The underlying exercises use synthetic or appropriately attributed learning data rather than proprietary MLB datasets.
+For projects 01–04, run [the demonstration schema](documentation/demo_schema.sql) in SQLite before executing the query files. Larger case studies contain their own setup or documentation. Projects 09–10 use explicitly dated Melbourne/VSBL source-backed snapshots and clearly labeled training replay cases; earlier exercises use synthetic or attributed learning data. No proprietary MLB data are published.
 
 ---
 

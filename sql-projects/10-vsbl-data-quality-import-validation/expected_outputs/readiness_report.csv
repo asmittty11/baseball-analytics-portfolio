@@ -1,0 +1,9 @@
+team,official_games,player_batches,missing_batches,coverage_pct,open_blockers,open_reviews,review_status
+Malvern,13,9,4,69.2,1,0,HOLD_QC
+Werribee,12,9,3,75.0,1,1,HOLD_QC
+Doncaster,14,5,9,35.7,0,0,PARTIAL
+Waverley,10,5,5,50.0,0,0,PARTIAL
+Cheltenham,13,12,1,92.3,0,1,PARTIAL
+Fitzroy,12,11,1,91.7,0,2,PARTIAL
+Melbourne,13,13,0,100.0,0,2,REVIEW_QC
+Geelong,13,,,,0,0,UNVERIFIED

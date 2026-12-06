@@ -1,0 +1,10 @@
+check_id,team,source_window,metric,observed_value,reference_value,delta,exception_status
+6,Malvern,Historical 9 games,Pitching runs vs official runs allowed,28,23,5,MISMATCH
+5,Fitzroy,Historical 11 games,Pitching runs vs official runs allowed,60,62,-2,MISMATCH
+8,Werribee,Batch D Trent Pantalleresco,Earned runs vs runs allowed,16,14,2,INVALID_VALUE
+4,Fitzroy,Historical 11 games,Batting runs vs official runs,49,48,1,MISMATCH
+7,Werribee,Batch C Jimmy Bent,Hits vs listed hit types,1,2,-1,MISMATCH
+9,Werribee,Batch G Cooper Bishop-Worn,Plate appearances vs components,5,6,-1,MISMATCH
+10,Werribee,Batch G Tevz Gantar,Plate appearances vs components,5,6,-1,MISMATCH
+12,Fitzroy,Latest Melbourne game,Batting runs in missing box,,10,,SOURCE_MISSING
+11,Melbourne,Latest Fitzroy game,Batting runs in missing box,,3,,SOURCE_MISSING

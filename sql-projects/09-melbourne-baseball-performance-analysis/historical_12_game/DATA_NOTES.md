@@ -1,0 +1,11 @@
+# Source provenance, limitations, and guardrails
+
+- **Source:** `data/melbourne_game12_snapshot.json` in [`asmittty11/melbourne-baseball-dashboard`](https://github.com/asmittty11/melbourne-baseball-dashboard/blob/main/data/melbourne_game12_snapshot.json). Source metadata dates the snapshot 2026-11-25 and identifies 12 supplied player-stat batches and 12 official games.
+- **Frozen snapshot:** Results are *through* the November 24 Malvern game; subsequent Melbourne games/results are not included. Do not label as the current season leaderboard.
+- **Source counts:** 15 individual batters; 9 individual pitchers; one TEAM TOTAL row in each table. The team-total rows must not be included in player aggregations.
+- **Batting:** `AVG=H/AB`; `TB=H+2B+2*3B+3*HR` where `H` already includes all hit types; `SLG=TB/AB`; **estimated** `OBP=(H+BB)/(AB+BB)`; **estimated** `OPS=estimated OBP+SLG`. Historical HBP/SF/CI are incompletely available, so full official OBP/OPS cannot be recovered from these columns.
+- **Batting qualification:** With 12 official team games, asterisks apply to **AVG only** for players with fewer than 24 PA (2 PA/game). `avg_qualification` is a supporting label, not an official OPS qualifier.
+- **Pitching:** Baseball `IP` stored as text: `.1` means one out and `.2` means two outs. `ERA=27*ER/outs`, `WHIP=3*(H+BB)/outs`. ERA qualification requires at least 12 recorded outs (one out per team game). Asterisks apply only to ERA.
+- **Known caveats carried from source:** Perrett's historical Game 8 Sandringham pitching interpretation remains provisional; source indicates sacrifice-bunt / PA inconsistencies for Zak Skinner and Lennard Pietersz; an all-zero identity row was not merged into William Kent. Preserve known unknowns rather than silently treating them as zero.
+- **Interpretation:** Rate stats from small samples can fluctuate substantially. Summing rates or averaging player ERA/WHIP is not valid for team totals. Cumulative snapshots do not establish pitching roles, pitch-by-pitch trends, batted-ball types, or game-level consistency.
+- **No publication effect:** These files are only an analytical/portfolio draft and do not alter the live GitHub Pages dashboard, official ladder, or club reports.
