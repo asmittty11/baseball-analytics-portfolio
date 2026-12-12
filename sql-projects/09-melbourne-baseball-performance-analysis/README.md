@@ -1,6 +1,6 @@
 # Melbourne Baseball Performance Analysis — SQL Project 09
 
-**SQLite · 2026–27 Victorian Summer Baseball League (VSBL) Premier Division 1 · Review-ready draft**
+**SQLite · 2026–27 Victorian Summer Baseball League (VSBL) Premier Division 1 · Published portfolio case study**
 
 ## Business objective
 Analyze Melbourne Baseball Club's cumulative batting and pitching performance using reproducible SQL, while reconciling individual player statistics with independent team totals. The case study is based on real, publicly shared club/source data, **not MLB employer data**.
@@ -12,6 +12,8 @@ The **main analysis** is frozen at **December 6, 2026**: 14 official Melbourne g
 1. Execute [`setup.sql`](setup.sql) in SQLite (or paste into DB Fiddle's schema editor).
 2. Run [`batting_analysis.sql`](batting_analysis.sql), [`pitching_analysis.sql`](pitching_analysis.sql), and the checks in [`validation_checks.sql`](validation_checks.sql) separately.
 3. Compare with [`expected_results.md`](expected_results.md). A standard-library [`verify.py`](verify.py) script is also included: `python verify.py`.
+
+**Week 10 applied capstone:** [Melbourne Player Performance & Qualification](week10-capstone/README.md) — a coaching-oriented reuse of the frozen 14-game player snapshot, with batting-average/ERA/WHIP qualification reports, verified CSV outputs, and a documented coaching memo. This is a historical learning exercise, not a live dashboard update.
 
 ## Analysis and demonstrated skills
 - Calculate AVG, SLG, and **estimated** OBP/OPS; exclude separate `TEAM TOTAL` rows from player aggregates.
@@ -28,4 +30,4 @@ Some historical plate-appearance/sacrifice-bunt records conflict and the Game 8 
 ## Authorship and learning context
 The original Week 8 work was completed in a human/AI-assisted SQL learning program. An early total-bases multiplier error was corrected; the pitching-query draft was substantially AI-constructed. The 14-game refresh, validation framework, README, and packaging are AI-assisted transformations of the user's reviewed source statistics; no claim of independent authorship or production deployment is made.
 
-**Status:** Review-only. Not committed to the portfolio repository and not deployed to the live Melbourne dashboard.
+**Publication:** This is a dated portfolio case study, not a production/live dashboard deployment.
