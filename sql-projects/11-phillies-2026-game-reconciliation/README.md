@@ -1,4 +1,4 @@
-# Philadelphia Phillies 2026 — Game Results & Data Reconciliation
+# Philadelphia Phillies 2026 - Game Results & Data Reconciliation
 
 **SQL portfolio case study · SQLite · Intermediate–Advanced**
 
