@@ -30,6 +30,7 @@ A live, browser-based analytics and scouting dashboard supporting Melbourne Base
 
 | Project | Focus | Skills demonstrated |
 | :--- | :--- | :--- |
+| **[2026 Phillies Game Reconciliation & Monthly Performance](sql-projects/11-phillies-2026-game-reconciliation/README.md)** | Hypothetical public-data Phillies results audit against simulated import defects | SQLite, LEFT JOIN, EXISTS, UNION ALL, QA reconciliation, conditional aggregation |
 | **[Melbourne Baseball Performance Analysis](sql-projects/09-melbourne-baseball-performance-analysis/README.md)** | Dated VSBL batting/pitching case study with independently reconciled club totals | SQLite, baseball IP-to-outs, ERA/WHIP, qualification, QC |
 | **[VSBL Data Quality & Import Validation](sql-projects/10-vsbl-data-quality-import-validation/README.md)** | Source coverage, exceptions, historical import replay and readiness triage | CTEs, LEFT JOIN, CASE, conditional aggregation, NULL handling |
 | **[Baseball Data Quality & SLA Monitoring](sql-projects/07-baseball-data-quality-sla/README.md)** | QC completion, backlog, SLA tracking and operator accountability | SQLite, aggregations, conditional metrics, reporting |
@@ -42,7 +43,7 @@ A live, browser-based analytics and scouting dashboard supporting Melbourne Base
 
 ### Reproducing the SQL work
 
-For projects 01–04, run [the demonstration schema](documentation/demo_schema.sql) in SQLite before executing the query files. Larger case studies contain their own setup or documentation. Projects 09–10 use explicitly dated Melbourne/VSBL source-backed snapshots and clearly labeled training replay cases; earlier exercises use synthetic or attributed learning data. No proprietary MLB data are published.
+For projects 01–04, run [the demonstration schema](documentation/demo_schema.sql) in SQLite before executing the query files. Larger case studies contain their own setup or documentation. Projects 09–10 use dated Melbourne/VSBL source-backed snapshots and training replay cases; project 11 uses publicly accessible 2026 Phillies results with a clearly labeled simulated staging feed. Earlier exercises use synthetic or attributed learning data. No proprietary MLB data are published.
 
 ---
 
