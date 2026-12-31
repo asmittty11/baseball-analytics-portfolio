@@ -1,4 +1,4 @@
-# Deliverable A — Reconciliation findings
+# Deliverable C - Reconciliation findings
 
 The comparison of the historical `official_results` table against the **simulated** `import_staging` feed identified the following issues:
 
