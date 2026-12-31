@@ -1,6 +1,6 @@
 # Philadelphia Phillies 2026 Game Results & Data Reconciliation
 
-**SQL Portfolio Project | Intermediate–Advanced | SQLite**
+**SQL Portfolio Project | Intermediate-Advanced | SQLite**
 
 ## Project Overview
 
@@ -30,7 +30,7 @@ An important consideration was the April 30 doubleheader. Two separate games too
 
 ## Project Objectives
 
-### Deliverable A – Game Data Reconciliation
+### Deliverable A - Game Data Reconciliation
 
 Developed a SQL exception report comparing the historical reference results against the simulated import feed.
 
@@ -58,9 +58,9 @@ These exceptions demonstrate inconsistencies involving duplicate identifiers, in
 
 Each discrepancy would require investigation and correction against the authoritative historical reference before the hypothetical imported data could be reliably used for operational reporting.
 
-**Implementation note:** The submitted SQL [exception report](sql/01-reconciliation.sql) filters for venue mismatches, but does not yet display a dedicated venue-issue label or both sets of compared values side by side. The findings above identify the underlying issues after reviewing the affected rows. A production-ready iteration would improve those diagnostics.
+**Implementation Note:** The submitted SQL [exception report](sql/01-reconciliation.sql) filters for venue mismatches, but does not yet display a dedicated venue-issue label or both sets of compared values side by side. The findings above identify the underlying issues after reviewing the affected rows. A production-ready iteration would improve those diagnostics.
 
-### Deliverable B – Monthly Performance Analysis
+### Deliverable B - Monthly Performance Analysis
 
 Created a monthly performance report using the historical game results.
 
@@ -86,7 +86,7 @@ Monthly results are grouped using SQLite's `strftime()` function and sorted chro
 | May 2026 | 28 | 18 | 10 | 64.3% | +19 |
 | **Total** | **59** | **30** | **29** | **50.8%** | **-26** |
 
-### Deliverable C – Business Interpretation
+### Deliverable C - Business Interpretation
 
 Reviewed the reconciliation findings and assessed their potential impact on reporting accuracy and Baseball Operations.
 
@@ -124,7 +124,7 @@ This project provided practical experience with the following SQL concepts:
 
 The historical game results were compiled from publicly accessible records, including Baseball Almanac's 2026 Philadelphia Phillies schedule.
 
-**Public source:** [Baseball Almanac — 2026 Philadelphia Phillies Schedule](https://www.baseball-almanac.com/teamstats/schedule.php?t=PHI&y=2026)
+**Public Source:** [Baseball Almanac - 2026 Philadelphia Phillies Schedule](https://www.baseball-almanac.com/teamstats/schedule.php?t=PHI&y=2026)
 
 **Project Data Disclosure**
 
